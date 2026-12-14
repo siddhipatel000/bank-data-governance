@@ -1,0 +1,143 @@
+# Data quality rules. Each rule has one owner, a severity and a pass-rate target.
+#
+# check     not_null | regex | allowed | range | unique | foreign_key | sql (returns the failing ids as "id")
+# where     optional SQL filter: the rule only applies to these rows
+# severity  critical (weight 3) | major (2) | minor (1)
+# action    fix        = safe automatic correction, done in clean.py
+#           verify     = use the account balance as evidence: correct it, confirm it is genuine, or quarantine it
+#           quarantine = keep the record out of reports until the owner resolves it
+#           review     = leave it in, but put it on the owner's list
+
+# ---------------------------------------------------------------- customers
+- {id: CUS-01, table: customers, column: email, name: Email is filled in, dimension: completeness, check: not_null, severity: major, owner: Customer Onboarding, target: 99, action: fix}
+- {id: CUS-02, table: customers, column: email, name: Email has a valid format, dimension: validity, check: regex, pattern: '[^@\s]+@[^@\s]+\.[a-z]{2,}', severity: major, owner: Customer Onboarding, target: 99, action: fix}
+- id: CUS-03
+  table: customers
+  column: email
+  name: Email matches the CRM
+  dimension: accuracy
+  check: sql
+  applies: SELECT COUNT(*) FROM customers JOIN crm_contacts r USING (customer_id) WHERE customers.email LIKE '%@%'
+  sql: SELECT c.customer_id AS id FROM customers c JOIN crm_contacts r USING (customer_id) WHERE c.email LIKE '%@%' AND c.email <> r.email
+  severity: minor
+  owner: CRM Team
+  target: 99
+  action: review
+- {id: CUS-04, table: customers, column: date_of_birth, name: Birth date is filled in, dimension: completeness, check: not_null, severity: critical, owner: Customer Onboarding, target: 99.5, action: review}
+- {id: CUS-05, table: customers, column: date_of_birth, name: Customer is 18 to 110 years old, dimension: validity, check: range, min: '1915-12-31', max: '2007-12-31', severity: critical, owner: Customer Onboarding, target: 99.9, action: review}
+- {id: CUS-06, table: customers, column: country, name: Country uses the standard name, dimension: consistency, check: allowed, values: [United Kingdom, Germany, France, Spain, Ireland], severity: major, owner: Data Office, target: 99, action: fix}
+- {id: CUS-07, table: customers, column: national_id, name: National ID belongs to one customer, dimension: uniqueness, check: unique, severity: critical, owner: Customer Onboarding, target: 99.9, action: quarantine}
+- id: CUS-08
+  table: customers
+  column: phone
+  name: No second customer with the same phone and birth date
+  dimension: uniqueness
+  check: sql
+  sql: SELECT b.customer_id AS id FROM customers b JOIN customers a ON a.phone = b.phone AND a.date_of_birth = b.date_of_birth AND a.customer_id < b.customer_id
+  severity: major
+  owner: Customer Onboarding
+  target: 99.5
+  action: review
+- {id: CUS-09, table: customers, column: kyc_date, name: Verified customers have a check date, dimension: completeness, check: not_null, where: "kyc_status = 'verified'", severity: critical, owner: Compliance, target: 99.9, action: review}
+
+# ---------------------------------------------------------------- accounts
+- {id: ACC-01, table: accounts, column: customer_id, name: Account belongs to a real customer, dimension: consistency, check: foreign_key, parent: customers, severity: critical, owner: Core Banking, target: 99.9, action: review}
+- {id: ACC-02, table: accounts, column: currency, name: Currency is a valid ISO code, dimension: validity, check: allowed, values: [USD, EUR, GBP], severity: critical, owner: Core Banking, target: 99.9, action: fix}
+- id: ACC-03
+  table: accounts
+  column: opened_date
+  name: Account opened on or after signup
+  dimension: consistency
+  check: sql
+  sql: SELECT a.account_id AS id FROM accounts a JOIN customers c USING (customer_id) WHERE a.opened_date < c.signup_date
+  severity: minor
+  owner: Core Banking
+  target: 99.5
+  action: review
+- id: ACC-04
+  table: accounts
+  column: balance
+  name: Balance equals opening balance plus transactions
+  dimension: accuracy
+  check: sql
+  sql: >
+    SELECT a.account_id AS id FROM accounts a LEFT JOIN
+      (SELECT account_id, SUM(CASE WHEN txn_type = 'deposit' THEN amount ELSE -amount END) AS net
+       FROM transactions GROUP BY account_id) t USING (account_id)
+    WHERE ABS(a.opening_balance + COALESCE(t.net, 0) - a.balance) > 1
+  severity: critical
+  owner: Finance
+  target: 99.5
+  action: review
+
+# ---------------------------------------------------------------- transactions
+- {id: TXN-01, table: transactions, column: account_id, name: Transaction belongs to a real account, dimension: consistency, check: foreign_key, parent: accounts, severity: critical, owner: Payments, target: 99.9, action: quarantine}
+- {id: TXN-02, table: transactions, column: amount, name: Amount is above zero, dimension: validity, check: range, min: 0.01, severity: critical, owner: Payments, target: 99.9, action: verify}
+- id: TXN-03
+  table: transactions
+  column: amount
+  name: Amount is below 40x the usual size for its type
+  dimension: accuracy
+  check: sql
+  sql: >
+    WITH r AS (SELECT txn_id, txn_type, amount, ROW_NUMBER() OVER (PARTITION BY txn_type ORDER BY amount) AS rn,
+                      COUNT(*) OVER (PARTITION BY txn_type) AS n FROM transactions),
+         m AS (SELECT txn_type, amount AS median FROM r WHERE rn = (n + 1) / 2)
+    SELECT txn_id AS id FROM transactions JOIN m USING (txn_type) WHERE amount > 40 * median
+  severity: major
+  owner: Payments
+  target: 99.9
+  action: verify
+- {id: TXN-04, table: transactions, column: txn_ts, name: Transaction date is not in the future, dimension: validity, check: range, max: '2025-12-31 23:59:59', severity: critical, owner: Payments, target: 99.9, action: quarantine}
+- id: TXN-05
+  table: transactions
+  column: load_date
+  name: Loaded within 3 days
+  dimension: timeliness
+  check: sql
+  sql: SELECT txn_id AS id FROM transactions WHERE julianday(load_date) - julianday(date(txn_ts)) > 3
+  severity: major
+  owner: Data Engineering
+  target: 99
+  action: review
+- {id: TXN-06, table: transactions, column: merchant_category, name: Card payments have a merchant category, dimension: completeness, check: not_null, where: "txn_type = 'card'", severity: minor, owner: Payments, target: 99, action: review}
+- id: TXN-07
+  table: transactions
+  column: txn_id
+  name: Transaction is not loaded twice
+  dimension: uniqueness
+  check: sql
+  sql: >
+    SELECT txn_id AS id FROM (SELECT txn_id, ROW_NUMBER() OVER
+      (PARTITION BY account_id, txn_ts, txn_type, amount ORDER BY txn_id) AS copy FROM transactions) WHERE copy > 1
+  severity: critical
+  owner: Data Engineering
+  target: 99.9
+  action: quarantine
+
+# ---------------------------------------------------------------- loans
+- {id: LOA-01, table: loans, column: customer_id, name: Loan belongs to a real customer, dimension: consistency, check: foreign_key, parent: customers, severity: critical, owner: Lending, target: 99.9, action: review}
+- {id: LOA-02, table: loans, column: interest_rate, name: Interest rate is 0.5% to 35%, dimension: validity, check: range, min: 0.5, max: 35, severity: critical, owner: Lending, target: 99.5, action: fix}
+- id: LOA-03
+  table: loans
+  column: outstanding
+  name: Customer does not owe more than was borrowed
+  dimension: accuracy
+  check: sql
+  sql: SELECT loan_id AS id FROM loans WHERE outstanding > principal
+  severity: critical
+  owner: Lending
+  target: 99.5
+  action: quarantine
+- id: LOA-04
+  table: loans
+  column: outstanding
+  name: Closed loans have nothing left to pay
+  dimension: consistency
+  check: sql
+  where: "status = 'closed'"
+  sql: SELECT loan_id AS id FROM loans WHERE status = 'closed' AND outstanding > 0
+  severity: major
+  owner: Lending
+  target: 99.5
+  action: fix

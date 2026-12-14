@@ -1,0 +1,73 @@
+# Data catalog: what every table and column means, who owns it and how sensitive it is.
+# Column format: [sensitivity, personal data?, masking method, description]
+# Sensitivity:   internal < confidential < restricted
+# Masking:       keep | token (keyed hash) | drop | age_band | month
+tables:
+  customers:
+    owner: Customer Onboarding
+    source: Mobile app and branch onboarding
+    description: One row per customer
+    columns:
+      customer_id: [confidential, false, token, Customer number used to join tables]
+      full_name: [restricted, true, drop, Legal name]
+      email: [restricted, true, drop, Contact email]
+      phone: [restricted, true, drop, Mobile number in international format]
+      national_id: [restricted, true, drop, Government ID number (synthetic)]
+      date_of_birth: [restricted, true, age_band, Birth date]
+      country: [internal, false, keep, Country of residence (standard English name)]
+      kyc_status: [confidential, false, keep, 'Identity check result: verified or pending']
+      signup_date: [internal, false, month, Date the customer joined]
+      kyc_date: [confidential, false, drop, Date the identity check was passed]
+  accounts:
+    owner: Core Banking
+    source: Core banking system
+    description: One row per bank account
+    columns:
+      account_id: [confidential, false, token, Account number]
+      customer_id: [confidential, false, token, Customer who owns the account]
+      account_type: [internal, false, keep, current or savings]
+      currency: [internal, false, keep, ISO currency code]
+      opened_date: [internal, false, month, Date the account was opened]
+      opening_balance: [confidential, false, keep, Balance at the start of 2025 or at opening]
+      balance: [confidential, false, keep, Balance on 31 Dec 2025]
+  transactions:
+    owner: Payments
+    source: Payment processor, nightly file
+    description: One row per money movement in 2025
+    columns:
+      txn_id: [internal, false, token, Transaction number]
+      account_id: [confidential, false, token, Account the money moved in or out of]
+      txn_ts: [confidential, false, month, Date and time of the transaction]
+      txn_type: [internal, false, keep, 'deposit, withdrawal, card or transfer_out']
+      amount: [confidential, false, keep, Amount in account currency (always positive)]
+      merchant_category: [internal, false, keep, Type of shop (card payments only)]
+      load_date: [internal, false, drop, Date the row reached the database]
+  loans:
+    owner: Lending
+    source: Loan management system
+    description: One row per loan
+    columns:
+      loan_id: [confidential, false, token, Loan number]
+      customer_id: [confidential, false, token, Customer who took the loan]
+      principal: [confidential, false, keep, Amount borrowed]
+      interest_rate: [confidential, false, keep, 'Yearly rate in percent, e.g. 7.5']
+      status: [internal, false, keep, active or closed]
+      start_date: [internal, false, month, Date the loan started]
+      outstanding: [confidential, false, keep, Amount still owed]
+  crm_contacts:
+    owner: CRM Team
+    source: CRM system
+    description: Second copy of contact details, used to cross-check the bank's own records
+    columns:
+      customer_id: [confidential, false, token, Customer number]
+      email: [restricted, true, drop, Contact email held in the CRM]
+      phone: [restricted, true, drop, Phone number held in the CRM]
+
+# Which columns feed each number in the management report
+lineage:
+  Customers: [customers.customer_id, customers.national_id, customers.phone]
+  UK customers: [customers.country]
+  Average customer age: [customers.date_of_birth]
+  Transaction volume 2025 (USD): [transactions.txn_id, transactions.amount, transactions.txn_ts, transactions.account_id, accounts.currency]
+  Average loan rate (%): [loans.interest_rate]
+  Outstanding loans (USD): [loans.outstanding]
