@@ -1,0 +1,25 @@
+rule_id,table,column,rule,dimension,severity,owner,action,records_checked,failed,pass_rate_pct,target_pct,meets_target
+CUS-01,customers,email,Email is filled in,completeness,major,Customer Onboarding,fix,8106,147,98.19,99.0,False
+CUS-02,customers,email,Email has a valid format,validity,major,Customer Onboarding,fix,8106,82,98.99,99.0,False
+CUS-03,customers,email,Email matches the CRM,accuracy,minor,CRM Team,review,5448,60,98.9,99.0,False
+CUS-04,customers,date_of_birth,Birth date is filled in,completeness,critical,Customer Onboarding,review,8106,176,97.83,99.5,False
+CUS-05,customers,date_of_birth,Customer is 18 to 110 years old,validity,critical,Customer Onboarding,review,8106,24,99.7,99.9,False
+CUS-06,customers,country,Country uses the standard name,consistency,major,Data Office,fix,8106,366,95.48,99.0,False
+CUS-07,customers,national_id,National ID belongs to one customer,uniqueness,critical,Customer Onboarding,quarantine,8106,65,99.2,99.9,False
+CUS-08,customers,phone,No second customer with the same phone and birth date,uniqueness,major,Customer Onboarding,review,8106,57,99.3,99.5,False
+CUS-09,customers,kyc_date,Verified customers have a check date,completeness,critical,Compliance,review,7628,42,99.45,99.9,False
+ACC-01,accounts,customer_id,Account belongs to a real customer,consistency,critical,Core Banking,review,11000,59,99.46,99.9,False
+ACC-02,accounts,currency,Currency is a valid ISO code,validity,critical,Core Banking,fix,11000,94,99.15,99.9,False
+ACC-03,accounts,opened_date,Account opened on or after signup,consistency,minor,Core Banking,review,11000,38,99.65,99.5,True
+ACC-04,accounts,balance,Balance equals opening balance plus transactions,accuracy,critical,Finance,review,11000,1028,90.65,99.5,False
+TXN-01,transactions,account_id,Transaction belongs to a real account,consistency,critical,Payments,quarantine,60516,172,99.72,99.9,False
+TXN-02,transactions,amount,Amount is above zero,validity,critical,Payments,verify,60516,131,99.78,99.9,False
+TXN-03,transactions,amount,Amount is below 40x the usual size for its type,accuracy,major,Payments,verify,60516,105,99.83,99.9,False
+TXN-04,transactions,txn_ts,Transaction date is not in the future,validity,critical,Payments,quarantine,60516,68,99.89,99.9,False
+TXN-05,transactions,load_date,Loaded within 3 days,timeliness,major,Data Engineering,review,60516,1013,98.33,99.0,False
+TXN-06,transactions,merchant_category,Card payments have a merchant category,completeness,minor,Payments,review,28992,333,98.85,99.0,False
+TXN-07,transactions,txn_id,Transaction is not loaded twice,uniqueness,critical,Data Engineering,quarantine,60516,516,99.15,99.9,False
+LOA-01,loans,customer_id,Loan belongs to a real customer,consistency,critical,Lending,review,2500,18,99.28,99.9,False
+LOA-02,loans,interest_rate,Interest rate is 0.5% to 35%,validity,critical,Lending,fix,2500,59,97.64,99.5,False
+LOA-03,loans,outstanding,Customer does not owe more than was borrowed,accuracy,critical,Lending,quarantine,2500,21,99.16,99.5,False
+LOA-04,loans,outstanding,Closed loans have nothing left to pay,consistency,major,Lending,fix,642,14,97.82,99.5,False

@@ -1,0 +1,10 @@
+owner,score,rules,rules_below_target,failed_checks
+Data Engineering,98.82,2,2,1529
+Finance,90.65,1,1,1028
+Payments,99.72,5,5,809
+Customer Onboarding,98.88,6,6,551
+Data Office,95.48,1,1,366
+Core Banking,99.35,3,2,191
+Lending,98.53,4,4,112
+CRM Team,98.9,1,1,60
+Compliance,99.45,1,1,42

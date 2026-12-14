@@ -1,0 +1,861 @@
+rule_id,table,column,record_id,severity,owner,action
+CUS-07,customers,national_id,C008001,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008002,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008003,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008004,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008005,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008006,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008007,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008008,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008009,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008010,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008011,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008012,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008013,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008014,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008015,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008016,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008017,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008018,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008019,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008020,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008021,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008022,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008023,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008024,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008025,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008026,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008027,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008028,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008029,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008030,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008031,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008032,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008033,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008034,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008035,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008036,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008037,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008038,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008039,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008040,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008041,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008042,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008043,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008044,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008045,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008046,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008047,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008048,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008049,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008050,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008051,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008052,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008053,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008054,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008055,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008056,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008057,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008058,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008059,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008060,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008061,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008062,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008063,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008064,critical,Customer Onboarding,quarantine
+CUS-07,customers,national_id,C008065,critical,Customer Onboarding,quarantine
+TXN-01,transactions,account_id,T0000286,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0000571,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0000882,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0002045,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0002351,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0002488,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0003133,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0003235,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0003794,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0004015,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0004809,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0005040,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0005094,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0005503,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0006132,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0006143,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0006310,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0006670,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0006743,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0006837,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0006940,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0007105,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0007432,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0008299,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0008507,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0009460,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0009478,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0010259,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0010284,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0010954,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0011427,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0011548,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0011784,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0012237,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0012821,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0013028,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0013664,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0013903,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0014215,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0014318,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0014568,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0014679,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0015192,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0016422,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0016696,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0017122,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0017131,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0017497,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0017792,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0017958,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0018150,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0018189,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0018484,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0018667,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0019987,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0020208,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0020686,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0020994,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0022250,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0022547,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0022640,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0023173,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0023302,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0024052,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0024694,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0025238,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0025528,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0025770,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0026876,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0027232,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0027373,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0027668,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0027838,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0028045,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0028122,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0028329,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0028983,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0029686,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0030008,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0030551,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0030750,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0031715,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0032376,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0033334,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0033690,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0034163,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0034184,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0034252,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0034603,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0034684,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0034940,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0035047,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0035377,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0035527,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0035622,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0035646,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0036081,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0036501,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0036532,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0036899,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0036991,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0037048,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0038298,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0038565,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0039092,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0039380,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0039735,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0040166,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0040180,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0040260,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0041871,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0041951,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0042018,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0042684,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0043367,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0043988,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0044320,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0044599,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0044629,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0044675,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0044697,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0044718,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0045115,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0045245,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0045358,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0045452,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0046045,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0046819,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0047285,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0047444,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0047945,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0048008,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0048438,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0048562,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0048938,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0049202,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0049495,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0049919,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0050917,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0051182,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0051277,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0051347,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0051426,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0052157,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0052210,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0052522,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0052805,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0052953,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0053120,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0053550,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0053931,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0054024,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0054141,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0054537,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0055272,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0055838,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0056101,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0056116,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0056270,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0056611,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0056802,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0056941,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0057509,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0057560,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0057944,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0058797,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0059347,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0059451,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0059632,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0059657,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0059841,critical,Payments,quarantine
+TXN-01,transactions,account_id,T0059978,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0001491,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0002459,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0004911,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0005563,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0005822,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0005832,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0005906,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0007891,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0008058,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0008517,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0009600,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0009903,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0011112,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0011824,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0013427,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0013507,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0014854,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0016922,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0017617,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0018546,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0020486,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0020582,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0021137,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0021209,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0021297,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0021396,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0025310,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0025927,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0026348,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0027465,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0028601,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0028771,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0029334,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0029786,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0029985,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0031615,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0032902,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0033744,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0034455,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0035053,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0035730,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0040212,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0041170,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0042575,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0043530,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0044274,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0044413,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0044547,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0046570,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0047000,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0048661,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0050450,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0050856,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0051012,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0052506,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0052621,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0052989,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0053281,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0053359,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0053426,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0054700,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0054896,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0055739,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0056609,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0057126,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0057334,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0058192,critical,Payments,quarantine
+TXN-04,transactions,txn_ts,T0059791,critical,Payments,quarantine
+TXN-07,transactions,txn_id,T0060429,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060447,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060055,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060132,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060244,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060466,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060486,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060367,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060410,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060179,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060222,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060017,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060056,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060324,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060495,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060426,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060134,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060299,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060275,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060020,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060454,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060167,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060098,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060301,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060043,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060434,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060281,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060231,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060059,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060209,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060026,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060267,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060315,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060063,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060464,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060101,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060465,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060160,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060485,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060147,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060037,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060507,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060219,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060262,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060143,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060086,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060014,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060415,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060389,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060211,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060472,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060487,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060308,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060445,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060356,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060218,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060225,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060083,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060442,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060449,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060011,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060028,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060234,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060183,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060080,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060165,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060419,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060336,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060503,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060112,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060186,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060150,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060276,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060439,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060022,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060371,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060279,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060010,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060351,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060457,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060427,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060359,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060190,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060153,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060099,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060240,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060312,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060446,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060223,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060135,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060097,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060027,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060201,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060378,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060054,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060091,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060076,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060198,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060286,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060364,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060040,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060093,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060506,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060408,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060412,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060061,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060227,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060501,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060212,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060249,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060477,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060002,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060247,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060331,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060245,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060430,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060474,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060282,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060316,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060330,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060121,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060019,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060214,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060435,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060444,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060199,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060051,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060131,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060033,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060284,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060221,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060013,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060192,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060327,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060395,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060363,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060277,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060318,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060208,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060278,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060459,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060396,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060006,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060100,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060111,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060166,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060122,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060458,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060370,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060499,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060001,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060065,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060193,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060092,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060158,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060418,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060169,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060089,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060256,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060453,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060510,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060138,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060293,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060200,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060467,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060309,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060170,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060058,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060511,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060156,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060341,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060203,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060496,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060475,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060041,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060116,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060338,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060494,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060217,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060302,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060155,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060038,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060082,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060130,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060146,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060269,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060251,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060029,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060255,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060239,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060236,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060404,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060481,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060291,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060422,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060326,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060354,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060216,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060443,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060420,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060373,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060257,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060377,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060394,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060119,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060048,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060070,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060157,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060145,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060339,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060067,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060088,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060329,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060238,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060425,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060502,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060382,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060505,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060035,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060317,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060177,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060127,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060347,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060109,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060144,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060118,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060206,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060032,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060110,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060428,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060344,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060375,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060115,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060482,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060488,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060355,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060117,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060087,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060008,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060015,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060081,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060313,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060300,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060402,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060471,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060283,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060072,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060413,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060346,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060484,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060468,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060360,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060384,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060120,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060508,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060060,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060154,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060386,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060280,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060012,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060438,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060220,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060437,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060272,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060348,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060509,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060334,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060104,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060397,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060188,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060228,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060047,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060431,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060332,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060515,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060049,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060194,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060204,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060303,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060271,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060074,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060504,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060195,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060411,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060005,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060162,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060069,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060424,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060343,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060352,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060479,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060045,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060498,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060433,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060126,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060173,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060295,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060432,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060323,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060184,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060462,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060107,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060340,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060380,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060018,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060289,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060349,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060229,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060319,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060075,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060133,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060242,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060337,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060105,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060226,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060178,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060516,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060261,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060314,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060362,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060039,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060287,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060044,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060368,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060456,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060489,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060451,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060500,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060268,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060414,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060024,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060094,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060141,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060270,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060114,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060421,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060102,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060513,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060021,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060129,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060483,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060258,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060235,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060230,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060175,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060473,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060463,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060441,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060493,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060191,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060450,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060288,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060185,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060403,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060136,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060294,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060174,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060423,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060310,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060393,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060152,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060266,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060003,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060320,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060073,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060361,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060292,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060182,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060514,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060290,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060090,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060084,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060274,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060480,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060108,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060265,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060233,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060366,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060095,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060057,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060512,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060321,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060353,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060379,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060232,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060085,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060350,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060123,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060030,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060335,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060388,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060304,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060259,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060066,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060298,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060365,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060016,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060376,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060137,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060460,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060064,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060497,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060398,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060176,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060297,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060401,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060210,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060241,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060263,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060390,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060358,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060052,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060322,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060285,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060491,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060345,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060148,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060025,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060023,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060248,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060009,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060492,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060007,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060004,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060031,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060374,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060440,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060254,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060264,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060128,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060213,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060461,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060478,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060103,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060139,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060253,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060252,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060342,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060448,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060164,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060046,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060140,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060106,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060224,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060385,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060357,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060250,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060305,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060311,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060387,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060260,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060469,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060161,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060399,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060452,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060077,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060436,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060416,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060215,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060062,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060181,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060405,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060307,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060068,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060409,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060034,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060455,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060207,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060036,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060202,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060383,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060113,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060391,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060273,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060470,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060476,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060163,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060171,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060149,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060328,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060189,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060187,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060246,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060296,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060325,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060071,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060053,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060168,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060406,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060490,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060417,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060400,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060142,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060381,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060205,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060096,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060050,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060151,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060197,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060078,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060125,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060180,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060369,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060042,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060306,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060407,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060237,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060392,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060243,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060333,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060172,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060159,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060079,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060372,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060124,critical,Data Engineering,quarantine
+TXN-07,transactions,txn_id,T0060196,critical,Data Engineering,quarantine
+LOA-03,loans,outstanding,L00155,critical,Lending,quarantine
+LOA-03,loans,outstanding,L00202,critical,Lending,quarantine
+LOA-03,loans,outstanding,L00351,critical,Lending,quarantine
+LOA-03,loans,outstanding,L00375,critical,Lending,quarantine
+LOA-03,loans,outstanding,L00451,critical,Lending,quarantine
+LOA-03,loans,outstanding,L00756,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01061,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01142,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01171,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01260,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01382,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01398,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01548,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01649,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01844,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01909,critical,Lending,quarantine
+LOA-03,loans,outstanding,L01962,critical,Lending,quarantine
+LOA-03,loans,outstanding,L02052,critical,Lending,quarantine
+LOA-03,loans,outstanding,L02220,critical,Lending,quarantine
+LOA-03,loans,outstanding,L02275,critical,Lending,quarantine
+LOA-03,loans,outstanding,L02289,critical,Lending,quarantine
+TXN-02,transactions,amount,T0009317,critical,Payments,verify
+TXN-02,transactions,amount,T0009397,critical,Payments,verify
+TXN-02,transactions,amount,T0016324,critical,Payments,verify
+TXN-02,transactions,amount,T0022233,critical,Payments,verify
+TXN-02,transactions,amount,T0022733,critical,Payments,verify
+TXN-02,transactions,amount,T0023924,critical,Payments,verify
+TXN-02,transactions,amount,T0032790,critical,Payments,verify
+TXN-02,transactions,amount,T0037418,critical,Payments,verify
+TXN-02,transactions,amount,T0046640,critical,Payments,verify
+TXN-02,transactions,amount,T0050551,critical,Payments,verify
+TXN-03,transactions,amount,T0010448,major,Payments,verify
+TXN-03,transactions,amount,T0022924,major,Payments,verify
+TXN-03,transactions,amount,T0023536,major,Payments,verify
+TXN-03,transactions,amount,T0028498,major,Payments,verify
+TXN-03,transactions,amount,T0031834,major,Payments,verify
+TXN-03,transactions,amount,T0038140,major,Payments,verify
+TXN-03,transactions,amount,T0038533,major,Payments,verify
+TXN-03,transactions,amount,T0043772,major,Payments,verify

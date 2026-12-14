@@ -1,0 +1,5 @@
+table,score,rules,rules_below_target,failed_checks
+accounts,96.74,4,3,1219
+customers,98.64,9,9,1019
+loans,98.53,4,4,112
+transactions,99.46,7,7,2338

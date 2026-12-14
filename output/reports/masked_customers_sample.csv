@@ -1,0 +1,201 @@
+customer_token,age_band,country,kyc_status,signup_year
+d25c65337e2c9850,25-34,Ireland,verified,2025
+df5e30ba16246243,25-34,France,verified,2025
+869a15ba2b0c5369,65+,United Kingdom,verified,2025
+ac4869394c072433,65+,Germany,verified,2025
+0b736693cb5dba7b,35-44,Germany,verified,2024
+a9092ceca51ae029,35-44,United Kingdom,verified,2025
+13c2872cc33e229c,45-54,United Kingdom,verified,2024
+013de58554fb6983,45-54,France,verified,2025
+9851c152a99ac57a,25-34,France,verified,2024
+57ffa069b6cd6330,25-34,United Kingdom,verified,2023
+5ecadcfcec4f119d,65+,United Kingdom,verified,2025
+4ce6c129fe08c0e3,65+,United Kingdom,verified,2025
+40b9dad18d97209a,35-44,Ireland,verified,2023
+b27e9def0a19eff8,35-44,France,verified,2024
+e7adc36392ac3ef2,45-54,Ireland,verified,2025
+12b3a88bf2c18e2b,45-54,Germany,verified,2024
+fea247486e564841,35-44,United Kingdom,verified,2024
+881ecf09eaab74a7,35-44,France,verified,2023
+88fb26a6df49d513,45-54,France,verified,2024
+10d55b1dccab9e8c,45-54,United Kingdom,verified,2023
+cc40384854bb7fe0,45-54,Germany,verified,2024
+5d8e74a5c6f3fb9d,45-54,United Kingdom,verified,2025
+8be3e2ddf4db0989,25-34,Ireland,verified,2023
+eb49d4ebcffbecb3,25-34,Germany,verified,2023
+7d2dba72817af085,25-34,Germany,verified,2025
+18f84f0f89527033,25-34,Germany,verified,2024
+5f52d6396d225a5d,65+,Spain,verified,2023
+6b188bc9fec9dbc5,65+,Germany,verified,2024
+59471a48bbeda459,45-54,Spain,verified,2023
+b469e487e0ec7b8f,45-54,France,verified,2025
+37c8bff7d7af79a4,35-44,Germany,pending,2023
+ee25bb77fb7ee26a,35-44,Spain,verified,2025
+cbae72c953bd676f,45-54,France,verified,2025
+3f38f35878abec9e,65+,United Kingdom,verified,2024
+2b400e11640cf2d1,35-44,United Kingdom,verified,2023
+554f20ffb7a18ac0,45-54,France,verified,2023
+b90fcee3ce6a1b00,65+,Germany,verified,2023
+deac78f01639550d,35-44,France,verified,2024
+d69b2620fa050d67,18-24,Germany,verified,2024
+a17aa287bc20b5db,25-34,United Kingdom,verified,2023
+d282d547b3cc57c6,65+,Spain,verified,2025
+88b6141c450994d6,55-64,United Kingdom,verified,2025
+fc658294cd8fb08c,25-34,Germany,verified,2025
+4ef56a2e1279896a,55-64,Ireland,verified,2024
+a20f20dff8feb497,45-54,Ireland,verified,2023
+f157a2c98f313b49,45-54,France,verified,2024
+8f1770c06a05157e,25-34,Ireland,verified,2025
+2c5cf090c34f1088,55-64,Germany,verified,2025
+ef2e6a66bb27403a,35-44,Ireland,verified,2024
+227e70834f206dfb,25-34,France,verified,2025
+7237a884973bef54,55-64,Ireland,verified,2023
+cfea60e365d8c878,hidden,hidden,verified,2024
+50dbb51270f92151,65+,Spain,verified,2023
+029d9174abdb491f,65+,Germany,verified,2025
+44589ba7b1024d2a,65+,France,verified,2025
+571d3f27e7c25113,45-54,France,verified,2025
+1478916fc8e671cf,25-34,United Kingdom,pending,2025
+75191453cc61b39e,35-44,France,verified,2025
+e953f0dd58f5dc0a,25-34,United Kingdom,verified,2024
+e740b3353cb12b04,35-44,France,verified,2023
+de989f355588daab,45-54,Spain,verified,2024
+03f3d8b0bf626a03,55-64,United Kingdom,verified,2025
+0b13c2ce8f60133a,55-64,Ireland,verified,2023
+2c028250748a7a4f,65+,Spain,verified,2024
+8cf82cf221752e10,18-24,Germany,verified,2023
+5aefa57879195882,65+,United Kingdom,verified,2024
+d333642d05c693a2,35-44,Germany,verified,2025
+ce38dd26a84fa7d3,65+,United Kingdom,verified,2025
+bcde07d90c3cc2a9,25-34,Germany,verified,2024
+0bdd34be51f66299,65+,France,verified,2025
+27500ea3c3f1cbff,45-54,United Kingdom,verified,2023
+3dffb6e402487975,25-34,Germany,verified,2025
+34681fa8ba0b3f55,45-54,Germany,verified,2025
+988f0e53ab0683f1,55-64,United Kingdom,verified,2023
+755035baac9f6333,18-24,United Kingdom,verified,2023
+deba9e8a0d5ef1fb,18-24,France,verified,2025
+a12d0b5451c9f4a7,45-54,United Kingdom,verified,2024
+ac605a072169dd8d,65+,United Kingdom,verified,2023
+db53a63897fadcdf,65+,Germany,verified,2024
+753effd532c7c8f8,65+,France,verified,2024
+8cb96ee39e12ca05,45-54,United Kingdom,verified,2024
+5af200d215e694c8,unknown,United Kingdom,verified,2025
+9c6b38dec3469c20,35-44,United Kingdom,verified,2023
+81025de1cbd16f6b,55-64,United Kingdom,verified,2023
+32deaf77016930e0,45-54,United Kingdom,pending,2023
+bc03e3c4fad5d690,25-34,United Kingdom,pending,2025
+b88a4fdeac5afd23,55-64,United Kingdom,verified,2024
+275f6f8c637f6fd6,45-54,United Kingdom,verified,2023
+935df341561d9371,65+,France,verified,2025
+2bfbc4c842aaac8d,55-64,Ireland,verified,2023
+d5de4c3552842026,65+,United Kingdom,verified,2025
+57d6b60c9d9ab152,65+,Ireland,verified,2025
+cbb67e3b810283d4,65+,France,verified,2023
+ee83864b7223ff95,35-44,United Kingdom,verified,2025
+8107043df90ea95b,35-44,Germany,verified,2023
+56cb473067a04605,65+,France,verified,2025
+49992fe780aac5f3,35-44,France,verified,2024
+f2c7bce9afc761ac,65+,Spain,verified,2023
+dacfd2166c7b3307,45-54,France,verified,2025
+5c482692a189cb8e,45-54,Germany,verified,2023
+1095281719d9bc67,55-64,Ireland,verified,2024
+8c9808c4c5fa8e2e,65+,Germany,verified,2023
+fc1d083538331baa,25-34,United Kingdom,verified,2023
+5fae012956bae625,55-64,United Kingdom,verified,2023
+89a812377ba564aa,25-34,France,verified,2025
+5c40b8040a75b678,25-34,Germany,verified,2024
+6fd7ac765e368aec,65+,Germany,verified,2024
+3f45f3c86f4cb864,25-34,Germany,verified,2025
+f9fd53297725d8ba,65+,France,verified,2023
+0335bc247b30bb9e,18-24,Germany,verified,2025
+9988a7b08d58a210,45-54,United Kingdom,verified,2024
+8765ae1534819457,18-24,France,verified,2023
+9d117e52c8e669c0,35-44,United Kingdom,verified,2023
+07e781c598972245,18-24,Germany,verified,2023
+1a26fdf2473ed242,55-64,Ireland,verified,2023
+f96a5106cade8f1f,55-64,United Kingdom,verified,2023
+373e10f7640924bf,65+,Spain,verified,2024
+0a1821f24304c3a2,18-24,Germany,verified,2025
+ef60238a742cef79,55-64,United Kingdom,pending,2023
+0be5c0042266ecd2,18-24,Germany,verified,2023
+0444148140d3a7d3,65+,Germany,pending,2023
+b71dd7da1a5ca214,65+,United Kingdom,verified,2025
+6ad11e010c703b3e,55-64,United Kingdom,verified,2025
+43c36262c63b3531,65+,United Kingdom,verified,2023
+82b83180988d2142,45-54,United Kingdom,verified,2025
+d15c67d8a666c10c,35-44,Ireland,verified,2023
+6fb8c4d3dd7925e2,65+,United Kingdom,verified,2024
+fd0bb9164fd9ab42,45-54,United Kingdom,verified,2024
+fa97f8ab2adcb069,65+,United Kingdom,verified,2023
+bd410bb946835839,25-34,United Kingdom,verified,2024
+64083b9a8b24b32e,35-44,United Kingdom,pending,2024
+d8353089c26f7640,25-34,Germany,verified,2024
+19db4ee552285b33,25-34,United Kingdom,verified,2024
+e4fc781285d9aedc,18-24,France,verified,2023
+bc37f38196ff1018,55-64,United Kingdom,verified,2025
+7841c2b8941900d4,65+,United Kingdom,pending,2025
+a66d754345fd691f,25-34,Germany,verified,2024
+24fe043ef6dd9290,unknown,Germany,verified,2025
+37f6c8f5ef40d291,25-34,Germany,verified,2024
+c821af3ac3533999,35-44,Germany,verified,2023
+22bee1144b04581d,35-44,Germany,verified,2024
+b67ba096b0f651a5,25-34,France,verified,2024
+2d9167228767b606,25-34,United Kingdom,verified,2023
+2b1d841f92a8af84,55-64,France,verified,2023
+7b8f7b66090c8fcd,65+,Germany,verified,2023
+72dd0811af0b511b,45-54,Germany,verified,2023
+54b23f2cb1221685,65+,United Kingdom,pending,2023
+d7df49dd15bdc733,45-54,Germany,verified,2025
+4ee1f5172ae8f8b9,45-54,United Kingdom,verified,2023
+ccdc5f97fa12679e,18-24,Spain,verified,2024
+b898fc6af38e459e,45-54,Germany,verified,2025
+4c378541a19f4547,55-64,France,verified,2023
+e15c7406457ad26a,25-34,Germany,verified,2024
+b41627c30aecf012,55-64,Ireland,pending,2024
+2175771ba0abf02e,45-54,United Kingdom,verified,2025
+4c54c093db698c3e,65+,United Kingdom,verified,2023
+a4fdf3d4ccbc54f8,45-54,United Kingdom,verified,2024
+4c0073c0a2572752,45-54,France,verified,2025
+e3c9803ee7cb5002,25-34,Germany,verified,2025
+659e11e6ddb46ed6,45-54,Ireland,verified,2023
+879fa72e7cedb7fb,18-24,United Kingdom,verified,2024
+4883bec525052293,65+,United Kingdom,verified,2024
+099d4f0eb2b19585,35-44,France,verified,2023
+a80fd7df75bd579e,55-64,France,verified,2023
+d726ef197ff39c3f,65+,France,verified,2024
+b19bde5a884d039f,18-24,Germany,verified,2023
+3f81952d5d3071fb,65+,Germany,verified,2025
+0cbed5ede251cfb2,35-44,United Kingdom,verified,2025
+0e5cb8832db57c43,25-34,United Kingdom,verified,2023
+bcb0e145e31510eb,65+,United Kingdom,verified,2025
+7d0f24985d99eb8c,25-34,France,pending,2023
+ae4213f16839db0d,45-54,Ireland,verified,2025
+b28961bcf3dd77d2,65+,United Kingdom,verified,2025
+570d15e0c21feedf,65+,France,verified,2025
+877a9c3e24ac50c1,35-44,Ireland,verified,2025
+695e06303d9a5952,45-54,Ireland,verified,2024
+2387a0465219cc99,55-64,Spain,verified,2025
+7283288e240fac2f,18-24,United Kingdom,verified,2024
+f41f3bf8e646f411,18-24,Ireland,verified,2025
+fad47b8eea008fbf,45-54,France,verified,2025
+f1b056ed2e43f786,35-44,France,verified,2024
+282d4c46bf32fb3c,65+,Spain,verified,2024
+ab0518f7996f4487,25-34,United Kingdom,verified,2023
+ca19a3b6d6db09b4,35-44,Germany,verified,2025
+237734e82fd1a816,25-34,Spain,verified,2023
+a933b51269a1da96,25-34,Germany,verified,2023
+9748ef48ce8292b6,25-34,United Kingdom,verified,2024
+8fc285ae041871d2,25-34,Germany,verified,2024
+ebf6d6cd32ecfa79,25-34,United Kingdom,verified,2025
+e5d4e14e7037c78f,65+,United Kingdom,verified,2025
+c0811301e486b7bc,45-54,United Kingdom,verified,2023
+28c0acea4017930c,65+,United Kingdom,pending,2023
+5cdba9c28f4ec0f2,55-64,Spain,verified,2024
+97d12cf4befb9b40,35-44,France,verified,2023
+f532f469eac60567,25-34,Spain,verified,2024
+620ebce1bad914b5,65+,Ireland,verified,2024
+00cdaa670e0a00e5,25-34,France,verified,2025
+5ea00e32756b0309,25-34,Ireland,verified,2025
+7e2627b3ea6242cf,65+,France,verified,2025
+10731cd8ef456c50,65+,United Kingdom,verified,2023

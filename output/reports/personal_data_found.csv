@@ -1,0 +1,8 @@
+table,column,detected_as
+customers,full_name,person name
+customers,email,email address
+customers,phone,phone number
+customers,national_id,national ID
+customers,date_of_birth,birth date
+crm_contacts,email,email address
+crm_contacts,phone,phone number

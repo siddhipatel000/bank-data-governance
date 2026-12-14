@@ -1,0 +1,7 @@
+dimension,score,rules,rules_below_target,failed_checks
+accuracy,96.44,4,4,1214
+completeness,98.56,4,4,698
+consistency,98.69,6,5,667
+timeliness,98.33,1,1,1013
+uniqueness,99.21,3,3,638
+validity,99.2,6,6,458

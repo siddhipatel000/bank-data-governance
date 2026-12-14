@@ -1,0 +1,27 @@
+table,error_type,planted,caught,caught_pct
+transactions,wrong but normal amount,72,0,0.0
+customers,birth year off by one,42,0,0.0
+customers,mistyped but valid email,45,27,60.0
+transactions,decimal point shifted,93,82,88.2
+accounts,wrong balance,104,103,99.0
+transactions,transaction loaded twice,516,516,100.0
+transactions,negative amount,131,131,100.0
+transactions,missing merchant category,333,333,100.0
+transactions,late load,1013,1013,100.0
+transactions,future date,68,68,100.0
+loans,rate stored as a fraction,59,59,100.0
+loans,owes more than was borrowed,21,21,100.0
+loans,loan without a customer,18,18,100.0
+loans,closed but still owing,14,14,100.0
+accounts,account without a customer,59,59,100.0
+transactions,transaction without an account,172,172,100.0
+customers,missing email,147,147,100.0
+customers,missing birth date,176,176,100.0
+customers,impossible birth date,24,24,100.0
+customers,"duplicate customer, same ID number",65,65,100.0
+customers,"duplicate customer, new ID number",41,41,100.0
+customers,broken email format,82,82,100.0
+accounts,opened before signup,38,38,100.0
+accounts,invalid currency code,94,94,100.0
+customers,verified without a check date,42,42,100.0
+customers,non-standard country,366,366,100.0

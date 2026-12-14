@@ -1,0 +1,889 @@
+rule_id,table,column,record_id,old_value,new_value
+CUS-01,customers,email,C000023,,emma.fischer23@example.com
+CUS-01,customers,email,C000085,,chen.ito85@example.com
+CUS-01,customers,email,C000090,,samuel.fischer90@example.com
+CUS-01,customers,email,C000149,,priya.evans149@example.com
+CUS-01,customers,email,C000206,,nina.fischer206@example.com
+CUS-01,customers,email,C000309,,sofia.quinn309@example.com
+CUS-01,customers,email,C000328,,mateo.young328@example.com
+CUS-01,customers,email,C000389,,lucas.khan389@example.com
+CUS-01,customers,email,C000523,,mateo.okafor523@example.com
+CUS-01,customers,email,C000535,,zara.bello535@example.com
+CUS-01,customers,email,C000684,,lucas.khan684@example.com
+CUS-01,customers,email,C000783,,jonas.ito783@example.com
+CUS-01,customers,email,C001158,,ivan.evans1158@example.com
+CUS-01,customers,email,C001238,,yusuf.young1238@example.com
+CUS-01,customers,email,C001310,,nina.ito1310@example.com
+CUS-01,customers,email,C001314,,zara.moreau1314@example.com
+CUS-01,customers,email,C001345,,emma.ito1345@example.com
+CUS-01,customers,email,C001461,,lena.khan1461@example.com
+CUS-01,customers,email,C001482,,noah.archer1482@example.com
+CUS-01,customers,email,C001488,,lucas.novak1488@example.com
+CUS-01,customers,email,C001634,,lena.dunn1634@example.com
+CUS-01,customers,email,C001683,,nina.khan1683@example.com
+CUS-01,customers,email,C001717,,omar.patel1717@example.com
+CUS-01,customers,email,C001795,,liam.young1795@example.com
+CUS-01,customers,email,C002010,,sofia.costa2010@example.com
+CUS-01,customers,email,C002035,,nina.okafor2035@example.com
+CUS-01,customers,email,C002076,,emma.archer2076@example.com
+CUS-01,customers,email,C002158,,liam.lopez2158@example.com
+CUS-01,customers,email,C002161,,noah.khan2161@example.com
+CUS-01,customers,email,C002199,,ruth.novak2199@example.com
+CUS-01,customers,email,C002240,,aisha.moreau2240@example.com
+CUS-01,customers,email,C002256,,ruth.khan2256@example.com
+CUS-01,customers,email,C002258,,emma.archer2258@example.com
+CUS-01,customers,email,C002459,,mateo.okafor2459@example.com
+CUS-01,customers,email,C002503,,grace.novak2503@example.com
+CUS-01,customers,email,C002522,,ivan.moreau2522@example.com
+CUS-01,customers,email,C002633,,lucas.walsh2633@example.com
+CUS-01,customers,email,C002680,,grace.dunn2680@example.com
+CUS-01,customers,email,C002703,,omar.costa2703@example.com
+CUS-01,customers,email,C002877,,lena.ueda2877@example.com
+CUS-01,customers,email,C003012,,ivan.jones3012@example.com
+CUS-01,customers,email,C003042,,ava.singh3042@example.com
+CUS-01,customers,email,C003130,,mei.ueda3130@example.com
+CUS-01,customers,email,C003189,,ruth.fischer3189@example.com
+CUS-01,customers,email,C003315,,noah.novak3315@example.com
+CUS-01,customers,email,C003343,,noah.young3343@example.com
+CUS-01,customers,email,C003634,,nina.vogel3634@example.com
+CUS-01,customers,email,C003657,,omar.dunn3657@example.com
+CUS-01,customers,email,C003666,,ivan.khan3666@example.com
+CUS-01,customers,email,C003677,,samuel.bello3677@example.com
+CUS-01,customers,email,C003717,,ruth.ueda3717@example.com
+CUS-01,customers,email,C003809,,omar.fischer3809@example.com
+CUS-01,customers,email,C003928,,priya.moreau3928@example.com
+CUS-01,customers,email,C004004,,jonas.novak4004@example.com
+CUS-01,customers,email,C004085,,ivan.moreau4085@example.com
+CUS-01,customers,email,C004227,,liam.haddad4227@example.com
+CUS-01,customers,email,C004353,,daniel.singh4353@example.com
+CUS-01,customers,email,C004355,,samuel.walsh4355@example.com
+CUS-01,customers,email,C004428,,mia.evans4428@example.com
+CUS-01,customers,email,C004598,,mia.dunn4598@example.com
+CUS-01,customers,email,C004724,,lena.jones4724@example.com
+CUS-01,customers,email,C004764,,mateo.singh4764@example.com
+CUS-01,customers,email,C004768,,aisha.haddad4768@example.com
+CUS-01,customers,email,C004862,,noah.lopez4862@example.com
+CUS-01,customers,email,C004937,,yusuf.archer4937@example.com
+CUS-01,customers,email,C005013,,grace.walsh5013@example.com
+CUS-01,customers,email,C005101,,liam.jones5101@example.com
+CUS-01,customers,email,C005310,,sofia.rossi5310@example.com
+CUS-01,customers,email,C005326,,grace.evans5326@example.com
+CUS-01,customers,email,C005402,,lena.khan5402@example.com
+CUS-01,customers,email,C005487,,yusuf.dunn5487@example.com
+CUS-01,customers,email,C005576,,aisha.vogel5576@example.com
+CUS-01,customers,email,C005741,,lucas.rossi5741@example.com
+CUS-01,customers,email,C005842,,daniel.turner5842@example.com
+CUS-01,customers,email,C006051,,arjun.rossi6051@example.com
+CUS-01,customers,email,C006092,,ava.dunn6092@example.com
+CUS-01,customers,email,C006146,,jonas.walsh6146@example.com
+CUS-01,customers,email,C006313,,jonas.fischer6313@example.com
+CUS-01,customers,email,C006343,,liam.vogel6343@example.com
+CUS-01,customers,email,C006368,,ava.archer6368@example.com
+CUS-01,customers,email,C006388,,lucas.rossi6388@example.com
+CUS-01,customers,email,C006512,,arjun.moreau6512@example.com
+CUS-01,customers,email,C006586,,ava.quinn6586@example.com
+CUS-01,customers,email,C006590,,emma.ueda6590@example.com
+CUS-01,customers,email,C006606,,chen.fischer6606@example.com
+CUS-01,customers,email,C006636,,emma.ito6636@example.com
+CUS-01,customers,email,C006796,,aisha.ito6796@example.com
+CUS-01,customers,email,C006805,,emma.vogel6805@example.com
+CUS-01,customers,email,C006847,,grace.archer6847@example.com
+CUS-01,customers,email,C006947,,samuel.vogel6947@example.com
+CUS-01,customers,email,C007086,,lena.ito7086@example.com
+CUS-01,customers,email,C007099,,noah.khan7099@example.com
+CUS-01,customers,email,C007243,,noah.turner7243@example.com
+CUS-01,customers,email,C007262,,yusuf.costa7262@example.com
+CUS-01,customers,email,C007330,,yusuf.patel7330@example.com
+CUS-01,customers,email,C007423,,liam.evans7423@example.com
+CUS-01,customers,email,C007443,,liam.rossi7443@example.com
+CUS-01,customers,email,C007453,,ivan.dunn7453@example.com
+CUS-01,customers,email,C007473,,lena.young7473@example.com
+CUS-01,customers,email,C007605,,ruth.singh7605@example.com
+CUS-01,customers,email,C007638,,mia.khan7638@example.com
+CUS-01,customers,email,C007756,,ruth.singh7756@example.com
+CUS-01,customers,email,C007778,,sofia.rossi7778@example.com
+CUS-01,customers,email,C007919,,ruth.archer7919@example.com
+CUS-01,customers,email,C007946,,arjun.evans7946@example.com
+CUS-01,customers,email,C007972,,chen.moreau7972@example.com
+CUS-01,customers,email,C007994,,mei.costa7994@example.com
+CUS-02,customers,email,C000024,sofia.vogel24example.com,sofia.vogel24@example.com
+CUS-02,customers,email,C000089,priya.garcia89example.com,priya.garcia89@example.com
+CUS-02,customers,email,C000272,samuel.fischer272example.com,samuel.fischer272@example.com
+CUS-02,customers,email,C000320,yusuf.bello320example.com,yusuf.bello320@example.com
+CUS-02,customers,email,C000463,yusuf.garcia463example.com,yusuf.garcia463@example.com
+CUS-02,customers,email,C000927,omar.vogel927example.com,omar.vogel927@example.com
+CUS-02,customers,email,C000988,grace.lopez988example.com,grace.lopez988@example.com
+CUS-02,customers,email,C001039,grace.patel1039example.com,grace.patel1039@example.com
+CUS-02,customers,email,C001364,yusuf.walsh1364example.com,yusuf.walsh1364@example.com
+CUS-02,customers,email,C001493,noah.patel1493example.com,noah.patel1493@example.com
+CUS-02,customers,email,C001500,arjun.quinn1500example.com,arjun.quinn1500@example.com
+CUS-02,customers,email,C001587,nina.vogel1587example.com,nina.vogel1587@example.com
+CUS-02,customers,email,C001724,zara.ito1724example.com,zara.ito1724@example.com
+CUS-02,customers,email,C001839,arjun.okafor1839example.com,arjun.okafor1839@example.com
+CUS-02,customers,email,C002031,lena.rossi2031example.com,lena.rossi2031@example.com
+CUS-02,customers,email,C002168,arjun.quinn2168example.com,arjun.quinn2168@example.com
+CUS-02,customers,email,C002171,jonas.moreau2171example.com,jonas.moreau2171@example.com
+CUS-02,customers,email,C002262,omar.turner2262example.com,omar.turner2262@example.com
+CUS-02,customers,email,C002316,nina.archer2316example.com,nina.archer2316@example.com
+CUS-02,customers,email,C002378,omar.archer2378example.com,omar.archer2378@example.com
+CUS-02,customers,email,C002380,samuel.bello2380example.com,samuel.bello2380@example.com
+CUS-02,customers,email,C002421,arjun.archer2421example.com,arjun.archer2421@example.com
+CUS-02,customers,email,C002815,mia.novak2815example.com,mia.novak2815@example.com
+CUS-02,customers,email,C003133,chen.young3133example.com,chen.young3133@example.com
+CUS-02,customers,email,C003150,sofia.moreau3150example.com,sofia.moreau3150@example.com
+CUS-02,customers,email,C003237,emma.ueda3237example.com,emma.ueda3237@example.com
+CUS-02,customers,email,C003415,sofia.fischer3415example.com,sofia.fischer3415@example.com
+CUS-02,customers,email,C003494,sofia.costa3494example.com,sofia.costa3494@example.com
+CUS-02,customers,email,C003873,ava.lopez3873example.com,ava.lopez3873@example.com
+CUS-02,customers,email,C004067,emma.bello4067example.com,emma.bello4067@example.com
+CUS-02,customers,email,C004164,yusuf.rossi4164example.com,yusuf.rossi4164@example.com
+CUS-02,customers,email,C004650,aisha.ito4650example.com,aisha.ito4650@example.com
+CUS-02,customers,email,C004810,liam.ueda4810example.com,liam.ueda4810@example.com
+CUS-02,customers,email,C004963,chen.patel4963example.com,chen.patel4963@example.com
+CUS-02,customers,email,C005111,samuel.evans5111example.com,old.address5110@example.com
+CUS-02,customers,email,C005399,lena.bello5399example.com,lena.bello5399@example.com
+CUS-02,customers,email,C005500,mateo.khan5500example.com,mateo.khan5500@example.com
+CUS-02,customers,email,C005610,mei.bello5610example.com,mei.bello5610@example.com
+CUS-02,customers,email,C005627,liam.jones5627example.com,liam.jones5627@example.com
+CUS-02,customers,email,C005731,ivan.ueda5731example.com,ivan.ueda5731@example.com
+CUS-02,customers,email,C005764,priya.ito5764example.com,priya.ito5764@example.com
+CUS-02,customers,email,C005938,arjun.patel5938example.com,arjun.patel5938@example.com
+CUS-02,customers,email,C006078,samuel.novak6078example.com,samuel.novak6078@example.com
+CUS-02,customers,email,C006119,mia.costa6119example.com,mia.costa6119@example.com
+CUS-02,customers,email,C006141,ava.ito6141example.com,ava.ito6141@example.com
+CUS-02,customers,email,C006294,samuel.turner6294example.com,samuel.turner6294@example.com
+CUS-02,customers,email,C006403,mateo.rossi6403example.com,mateo.rossi6403@example.com
+CUS-02,customers,email,C006523,daniel.rossi6523example.com,daniel.rossi6523@example.com
+CUS-02,customers,email,C007285,jonas.haddad7285example.com,jonas.haddad7285@example.com
+CUS-02,customers,email,C007963,mia.okafor7963example.com,mia.okafor7963@example.com
+CUS-06,customers,country,C000022,UK,United Kingdom
+CUS-06,customers,country,C000030,FR,France
+CUS-06,customers,country,C000040,U.K.,United Kingdom
+CUS-06,customers,country,C000059,U.K.,United Kingdom
+CUS-06,customers,country,C000061,Espana,Spain
+CUS-06,customers,country,C000102,germany,Germany
+CUS-06,customers,country,C000187,UK,United Kingdom
+CUS-06,customers,country,C000200,Great Britain,United Kingdom
+CUS-06,customers,country,C000235,Great Britain,United Kingdom
+CUS-06,customers,country,C000259,united kingdom,United Kingdom
+CUS-06,customers,country,C000291,FR,France
+CUS-06,customers,country,C000353,Espana,Spain
+CUS-06,customers,country,C000376,Deutschland,Germany
+CUS-06,customers,country,C000386,Great Britain,United Kingdom
+CUS-06,customers,country,C000402,germany,Germany
+CUS-06,customers,country,C000428,Great Britain,United Kingdom
+CUS-06,customers,country,C000487,Great Britain,United Kingdom
+CUS-06,customers,country,C000501,Great Britain,United Kingdom
+CUS-06,customers,country,C000507,IE,Ireland
+CUS-06,customers,country,C000525,united kingdom,United Kingdom
+CUS-06,customers,country,C000576,Espana,Spain
+CUS-06,customers,country,C000595,Great Britain,United Kingdom
+CUS-06,customers,country,C000604,U.K.,United Kingdom
+CUS-06,customers,country,C000628,Deutschland,Germany
+CUS-06,customers,country,C000641,FR,France
+CUS-06,customers,country,C000657,Espana,Spain
+CUS-06,customers,country,C000698,germany,Germany
+CUS-06,customers,country,C000713,FR,France
+CUS-06,customers,country,C000717,UK,United Kingdom
+CUS-06,customers,country,C000730,U.K.,United Kingdom
+CUS-06,customers,country,C000786,FR,France
+CUS-06,customers,country,C000790,DE,Germany
+CUS-06,customers,country,C000809,U.K.,United Kingdom
+CUS-06,customers,country,C000815,DE,Germany
+CUS-06,customers,country,C000834,ireland,Ireland
+CUS-06,customers,country,C000864,france,France
+CUS-06,customers,country,C000868,UK,United Kingdom
+CUS-06,customers,country,C000894,Great Britain,United Kingdom
+CUS-06,customers,country,C000931,ES,Spain
+CUS-06,customers,country,C000933,DE,Germany
+CUS-06,customers,country,C000937,germany,Germany
+CUS-06,customers,country,C000939,Espana,Spain
+CUS-06,customers,country,C001010,FR,France
+CUS-06,customers,country,C001074,DE,Germany
+CUS-06,customers,country,C001129,FR,France
+CUS-06,customers,country,C001151,U.K.,United Kingdom
+CUS-06,customers,country,C001215,Deutschland,Germany
+CUS-06,customers,country,C001247,UK,United Kingdom
+CUS-06,customers,country,C001315,france,France
+CUS-06,customers,country,C001317,united kingdom,United Kingdom
+CUS-06,customers,country,C001404,U.K.,United Kingdom
+CUS-06,customers,country,C001449,IE,Ireland
+CUS-06,customers,country,C001463,Great Britain,United Kingdom
+CUS-06,customers,country,C001487,UK,United Kingdom
+CUS-06,customers,country,C001507,ireland,Ireland
+CUS-06,customers,country,C001520,FR,France
+CUS-06,customers,country,C001532,Great Britain,United Kingdom
+CUS-06,customers,country,C001551,U.K.,United Kingdom
+CUS-06,customers,country,C001584,UK,United Kingdom
+CUS-06,customers,country,C001598,FR,France
+CUS-06,customers,country,C001601,UK,United Kingdom
+CUS-06,customers,country,C001604,DE,Germany
+CUS-06,customers,country,C001614,france,France
+CUS-06,customers,country,C001616,DE,Germany
+CUS-06,customers,country,C001644,UK,United Kingdom
+CUS-06,customers,country,C001663,FR,France
+CUS-06,customers,country,C001701,IE,Ireland
+CUS-06,customers,country,C001746,Great Britain,United Kingdom
+CUS-06,customers,country,C001765,FR,France
+CUS-06,customers,country,C001797,Great Britain,United Kingdom
+CUS-06,customers,country,C001822,Deutschland,Germany
+CUS-06,customers,country,C001845,united kingdom,United Kingdom
+CUS-06,customers,country,C001850,FR,France
+CUS-06,customers,country,C001880,FR,France
+CUS-06,customers,country,C001892,ES,Spain
+CUS-06,customers,country,C001893,Espana,Spain
+CUS-06,customers,country,C001928,germany,Germany
+CUS-06,customers,country,C001955,united kingdom,United Kingdom
+CUS-06,customers,country,C002018,Great Britain,United Kingdom
+CUS-06,customers,country,C002024,ireland,Ireland
+CUS-06,customers,country,C002038,U.K.,United Kingdom
+CUS-06,customers,country,C002044,Deutschland,Germany
+CUS-06,customers,country,C002048,Great Britain,United Kingdom
+CUS-06,customers,country,C002053,ES,Spain
+CUS-06,customers,country,C002058,U.K.,United Kingdom
+CUS-06,customers,country,C002060,france,France
+CUS-06,customers,country,C002078,france,France
+CUS-06,customers,country,C002080,U.K.,United Kingdom
+CUS-06,customers,country,C002090,Deutschland,Germany
+CUS-06,customers,country,C002099,IE,Ireland
+CUS-06,customers,country,C002111,U.K.,United Kingdom
+CUS-06,customers,country,C002116,UK,United Kingdom
+CUS-06,customers,country,C002117,Deutschland,Germany
+CUS-06,customers,country,C002121,ES,Spain
+CUS-06,customers,country,C002130,U.K.,United Kingdom
+CUS-06,customers,country,C002146,france,France
+CUS-06,customers,country,C002156,UK,United Kingdom
+CUS-06,customers,country,C002173,Espana,Spain
+CUS-06,customers,country,C002205,ES,Spain
+CUS-06,customers,country,C002227,FR,France
+CUS-06,customers,country,C002238,Great Britain,United Kingdom
+CUS-06,customers,country,C002254,Espana,Spain
+CUS-06,customers,country,C002260,Deutschland,Germany
+CUS-06,customers,country,C002269,ES,Spain
+CUS-06,customers,country,C002280,UK,United Kingdom
+CUS-06,customers,country,C002294,DE,Germany
+CUS-06,customers,country,C002343,FR,France
+CUS-06,customers,country,C002348,united kingdom,United Kingdom
+CUS-06,customers,country,C002364,FR,France
+CUS-06,customers,country,C002381,Deutschland,Germany
+CUS-06,customers,country,C002431,united kingdom,United Kingdom
+CUS-06,customers,country,C002445,UK,United Kingdom
+CUS-06,customers,country,C002488,UK,United Kingdom
+CUS-06,customers,country,C002502,Espana,Spain
+CUS-06,customers,country,C002511,united kingdom,United Kingdom
+CUS-06,customers,country,C002512,ES,Spain
+CUS-06,customers,country,C002514,U.K.,United Kingdom
+CUS-06,customers,country,C002539,U.K.,United Kingdom
+CUS-06,customers,country,C002583,U.K.,United Kingdom
+CUS-06,customers,country,C002602,germany,Germany
+CUS-06,customers,country,C002628,FR,France
+CUS-06,customers,country,C002650,Great Britain,United Kingdom
+CUS-06,customers,country,C002670,ES,Spain
+CUS-06,customers,country,C002693,france,France
+CUS-06,customers,country,C002743,united kingdom,United Kingdom
+CUS-06,customers,country,C002758,Great Britain,United Kingdom
+CUS-06,customers,country,C002787,UK,United Kingdom
+CUS-06,customers,country,C002790,ireland,Ireland
+CUS-06,customers,country,C002796,U.K.,United Kingdom
+CUS-06,customers,country,C002819,germany,Germany
+CUS-06,customers,country,C002839,ireland,Ireland
+CUS-06,customers,country,C002884,FR,France
+CUS-06,customers,country,C002886,germany,Germany
+CUS-06,customers,country,C002948,ES,Spain
+CUS-06,customers,country,C002973,ireland,Ireland
+CUS-06,customers,country,C002989,Great Britain,United Kingdom
+CUS-06,customers,country,C003068,IE,Ireland
+CUS-06,customers,country,C003077,ES,Spain
+CUS-06,customers,country,C003079,FR,France
+CUS-06,customers,country,C003131,IE,Ireland
+CUS-06,customers,country,C003141,U.K.,United Kingdom
+CUS-06,customers,country,C003149,UK,United Kingdom
+CUS-06,customers,country,C003170,Espana,Spain
+CUS-06,customers,country,C003171,ireland,Ireland
+CUS-06,customers,country,C003206,Deutschland,Germany
+CUS-06,customers,country,C003212,ireland,Ireland
+CUS-06,customers,country,C003213,ireland,Ireland
+CUS-06,customers,country,C003291,FR,France
+CUS-06,customers,country,C003302,U.K.,United Kingdom
+CUS-06,customers,country,C003328,DE,Germany
+CUS-06,customers,country,C003349,FR,France
+CUS-06,customers,country,C003350,france,France
+CUS-06,customers,country,C003366,FR,France
+CUS-06,customers,country,C003398,Great Britain,United Kingdom
+CUS-06,customers,country,C003406,FR,France
+CUS-06,customers,country,C003411,france,France
+CUS-06,customers,country,C003417,U.K.,United Kingdom
+CUS-06,customers,country,C003427,Great Britain,United Kingdom
+CUS-06,customers,country,C003435,FR,France
+CUS-06,customers,country,C003454,DE,Germany
+CUS-06,customers,country,C003457,Espana,Spain
+CUS-06,customers,country,C003470,U.K.,United Kingdom
+CUS-06,customers,country,C003485,Deutschland,Germany
+CUS-06,customers,country,C003491,U.K.,United Kingdom
+CUS-06,customers,country,C003536,Espana,Spain
+CUS-06,customers,country,C003552,Deutschland,Germany
+CUS-06,customers,country,C003563,france,France
+CUS-06,customers,country,C003564,france,France
+CUS-06,customers,country,C003617,FR,France
+CUS-06,customers,country,C003661,germany,Germany
+CUS-06,customers,country,C003676,Deutschland,Germany
+CUS-06,customers,country,C003685,Great Britain,United Kingdom
+CUS-06,customers,country,C003702,united kingdom,United Kingdom
+CUS-06,customers,country,C003784,FR,France
+CUS-06,customers,country,C003806,france,France
+CUS-06,customers,country,C003838,united kingdom,United Kingdom
+CUS-06,customers,country,C003853,FR,France
+CUS-06,customers,country,C003943,UK,United Kingdom
+CUS-06,customers,country,C003987,france,France
+CUS-06,customers,country,C003995,Espana,Spain
+CUS-06,customers,country,C004061,FR,France
+CUS-06,customers,country,C004063,Espana,Spain
+CUS-06,customers,country,C004082,france,France
+CUS-06,customers,country,C004092,Espana,Spain
+CUS-06,customers,country,C004116,germany,Germany
+CUS-06,customers,country,C004117,france,France
+CUS-06,customers,country,C004139,germany,Germany
+CUS-06,customers,country,C004142,Great Britain,United Kingdom
+CUS-06,customers,country,C004182,U.K.,United Kingdom
+CUS-06,customers,country,C004183,Espana,Spain
+CUS-06,customers,country,C004196,UK,United Kingdom
+CUS-06,customers,country,C004197,Espana,Spain
+CUS-06,customers,country,C004247,UK,United Kingdom
+CUS-06,customers,country,C004272,france,France
+CUS-06,customers,country,C004275,DE,Germany
+CUS-06,customers,country,C004281,FR,France
+CUS-06,customers,country,C004293,Great Britain,United Kingdom
+CUS-06,customers,country,C004312,Great Britain,United Kingdom
+CUS-06,customers,country,C004322,ireland,Ireland
+CUS-06,customers,country,C004351,UK,United Kingdom
+CUS-06,customers,country,C004356,Espana,Spain
+CUS-06,customers,country,C004382,FR,France
+CUS-06,customers,country,C004387,Great Britain,United Kingdom
+CUS-06,customers,country,C004410,Espana,Spain
+CUS-06,customers,country,C004415,Great Britain,United Kingdom
+CUS-06,customers,country,C004434,DE,Germany
+CUS-06,customers,country,C004476,DE,Germany
+CUS-06,customers,country,C004503,united kingdom,United Kingdom
+CUS-06,customers,country,C004512,ES,Spain
+CUS-06,customers,country,C004536,DE,Germany
+CUS-06,customers,country,C004546,FR,France
+CUS-06,customers,country,C004555,germany,Germany
+CUS-06,customers,country,C004569,FR,France
+CUS-06,customers,country,C004584,germany,Germany
+CUS-06,customers,country,C004619,ES,Spain
+CUS-06,customers,country,C004623,united kingdom,United Kingdom
+CUS-06,customers,country,C004665,ireland,Ireland
+CUS-06,customers,country,C004667,UK,United Kingdom
+CUS-06,customers,country,C004679,ireland,Ireland
+CUS-06,customers,country,C004687,ES,Spain
+CUS-06,customers,country,C004698,Great Britain,United Kingdom
+CUS-06,customers,country,C004699,ireland,Ireland
+CUS-06,customers,country,C004738,united kingdom,United Kingdom
+CUS-06,customers,country,C004766,france,France
+CUS-06,customers,country,C004771,DE,Germany
+CUS-06,customers,country,C004782,france,France
+CUS-06,customers,country,C004817,germany,Germany
+CUS-06,customers,country,C004821,IE,Ireland
+CUS-06,customers,country,C004863,U.K.,United Kingdom
+CUS-06,customers,country,C004889,DE,Germany
+CUS-06,customers,country,C004903,FR,France
+CUS-06,customers,country,C004942,U.K.,United Kingdom
+CUS-06,customers,country,C004946,Deutschland,Germany
+CUS-06,customers,country,C005028,DE,Germany
+CUS-06,customers,country,C005044,IE,Ireland
+CUS-06,customers,country,C005054,UK,United Kingdom
+CUS-06,customers,country,C005069,ES,Spain
+CUS-06,customers,country,C005096,france,France
+CUS-06,customers,country,C005104,ES,Spain
+CUS-06,customers,country,C005141,Deutschland,Germany
+CUS-06,customers,country,C005158,Deutschland,Germany
+CUS-06,customers,country,C005244,ireland,Ireland
+CUS-06,customers,country,C005260,germany,Germany
+CUS-06,customers,country,C005269,FR,France
+CUS-06,customers,country,C005270,united kingdom,United Kingdom
+CUS-06,customers,country,C005278,germany,Germany
+CUS-06,customers,country,C005296,ES,Spain
+CUS-06,customers,country,C005327,Great Britain,United Kingdom
+CUS-06,customers,country,C005330,Great Britain,United Kingdom
+CUS-06,customers,country,C005332,united kingdom,United Kingdom
+CUS-06,customers,country,C005358,FR,France
+CUS-06,customers,country,C005380,france,France
+CUS-06,customers,country,C005401,united kingdom,United Kingdom
+CUS-06,customers,country,C005449,Espana,Spain
+CUS-06,customers,country,C005455,germany,Germany
+CUS-06,customers,country,C005460,U.K.,United Kingdom
+CUS-06,customers,country,C005461,ES,Spain
+CUS-06,customers,country,C005475,UK,United Kingdom
+CUS-06,customers,country,C005519,Deutschland,Germany
+CUS-06,customers,country,C005592,united kingdom,United Kingdom
+CUS-06,customers,country,C005634,IE,Ireland
+CUS-06,customers,country,C005668,france,France
+CUS-06,customers,country,C005686,Great Britain,United Kingdom
+CUS-06,customers,country,C005695,UK,United Kingdom
+CUS-06,customers,country,C005761,IE,Ireland
+CUS-06,customers,country,C005808,ireland,Ireland
+CUS-06,customers,country,C005813,Espana,Spain
+CUS-06,customers,country,C005816,U.K.,United Kingdom
+CUS-06,customers,country,C005825,Espana,Spain
+CUS-06,customers,country,C005829,Great Britain,United Kingdom
+CUS-06,customers,country,C005867,Espana,Spain
+CUS-06,customers,country,C005871,france,France
+CUS-06,customers,country,C005873,ireland,Ireland
+CUS-06,customers,country,C005896,germany,Germany
+CUS-06,customers,country,C005909,Great Britain,United Kingdom
+CUS-06,customers,country,C005937,Great Britain,United Kingdom
+CUS-06,customers,country,C005939,ireland,Ireland
+CUS-06,customers,country,C005965,united kingdom,United Kingdom
+CUS-06,customers,country,C005969,U.K.,United Kingdom
+CUS-06,customers,country,C005981,Deutschland,Germany
+CUS-06,customers,country,C005987,france,France
+CUS-06,customers,country,C006073,FR,France
+CUS-06,customers,country,C006095,FR,France
+CUS-06,customers,country,C006175,ES,Spain
+CUS-06,customers,country,C006184,U.K.,United Kingdom
+CUS-06,customers,country,C006192,germany,Germany
+CUS-06,customers,country,C006206,germany,Germany
+CUS-06,customers,country,C006244,germany,Germany
+CUS-06,customers,country,C006314,ES,Spain
+CUS-06,customers,country,C006332,UK,United Kingdom
+CUS-06,customers,country,C006345,DE,Germany
+CUS-06,customers,country,C006355,IE,Ireland
+CUS-06,customers,country,C006358,ES,Spain
+CUS-06,customers,country,C006374,U.K.,United Kingdom
+CUS-06,customers,country,C006376,DE,Germany
+CUS-06,customers,country,C006379,united kingdom,United Kingdom
+CUS-06,customers,country,C006394,FR,France
+CUS-06,customers,country,C006396,germany,Germany
+CUS-06,customers,country,C006399,U.K.,United Kingdom
+CUS-06,customers,country,C006428,FR,France
+CUS-06,customers,country,C006476,UK,United Kingdom
+CUS-06,customers,country,C006500,united kingdom,United Kingdom
+CUS-06,customers,country,C006528,Great Britain,United Kingdom
+CUS-06,customers,country,C006565,united kingdom,United Kingdom
+CUS-06,customers,country,C006634,UK,United Kingdom
+CUS-06,customers,country,C006647,Deutschland,Germany
+CUS-06,customers,country,C006649,FR,France
+CUS-06,customers,country,C006661,U.K.,United Kingdom
+CUS-06,customers,country,C006662,Espana,Spain
+CUS-06,customers,country,C006713,united kingdom,United Kingdom
+CUS-06,customers,country,C006724,united kingdom,United Kingdom
+CUS-06,customers,country,C006751,DE,Germany
+CUS-06,customers,country,C006759,Espana,Spain
+CUS-06,customers,country,C006784,FR,France
+CUS-06,customers,country,C006817,UK,United Kingdom
+CUS-06,customers,country,C006825,france,France
+CUS-06,customers,country,C006837,IE,Ireland
+CUS-06,customers,country,C006848,germany,Germany
+CUS-06,customers,country,C006902,france,France
+CUS-06,customers,country,C006911,france,France
+CUS-06,customers,country,C006935,U.K.,United Kingdom
+CUS-06,customers,country,C006941,FR,France
+CUS-06,customers,country,C006966,FR,France
+CUS-06,customers,country,C006992,IE,Ireland
+CUS-06,customers,country,C007014,UK,United Kingdom
+CUS-06,customers,country,C007017,Deutschland,Germany
+CUS-06,customers,country,C007044,united kingdom,United Kingdom
+CUS-06,customers,country,C007048,Deutschland,Germany
+CUS-06,customers,country,C007055,FR,France
+CUS-06,customers,country,C007085,united kingdom,United Kingdom
+CUS-06,customers,country,C007095,FR,France
+CUS-06,customers,country,C007153,Deutschland,Germany
+CUS-06,customers,country,C007214,france,France
+CUS-06,customers,country,C007258,U.K.,United Kingdom
+CUS-06,customers,country,C007346,Deutschland,Germany
+CUS-06,customers,country,C007417,DE,Germany
+CUS-06,customers,country,C007425,DE,Germany
+CUS-06,customers,country,C007495,UK,United Kingdom
+CUS-06,customers,country,C007522,Deutschland,Germany
+CUS-06,customers,country,C007527,Espana,Spain
+CUS-06,customers,country,C007562,Deutschland,Germany
+CUS-06,customers,country,C007579,ES,Spain
+CUS-06,customers,country,C007616,united kingdom,United Kingdom
+CUS-06,customers,country,C007645,U.K.,United Kingdom
+CUS-06,customers,country,C007712,UK,United Kingdom
+CUS-06,customers,country,C007735,FR,France
+CUS-06,customers,country,C007736,IE,Ireland
+CUS-06,customers,country,C007739,Great Britain,United Kingdom
+CUS-06,customers,country,C007750,germany,Germany
+CUS-06,customers,country,C007755,germany,Germany
+CUS-06,customers,country,C007803,france,France
+CUS-06,customers,country,C007813,ES,Spain
+CUS-06,customers,country,C007814,Espana,Spain
+CUS-06,customers,country,C007819,france,France
+CUS-06,customers,country,C007831,U.K.,United Kingdom
+CUS-06,customers,country,C007833,UK,United Kingdom
+CUS-06,customers,country,C007844,Great Britain,United Kingdom
+CUS-06,customers,country,C007850,FR,France
+CUS-06,customers,country,C007859,U.K.,United Kingdom
+CUS-06,customers,country,C007914,IE,Ireland
+CUS-06,customers,country,C007916,UK,United Kingdom
+CUS-06,customers,country,C007940,ES,Spain
+CUS-06,customers,country,C007960,united kingdom,United Kingdom
+CUS-06,customers,country,C007970,france,France
+CUS-06,customers,country,C007971,FR,France
+CUS-06,customers,country,C007999,U.K.,United Kingdom
+ACC-02,accounts,currency,A000222,STG,GBP
+ACC-02,accounts,currency,A000352,Euro,EUR
+ACC-02,accounts,currency,A000389,US$,USD
+ACC-02,accounts,currency,A000542,Euro,EUR
+ACC-02,accounts,currency,A000545,Euro,EUR
+ACC-02,accounts,currency,A000762,US$,USD
+ACC-02,accounts,currency,A000923,Euro,EUR
+ACC-02,accounts,currency,A000947,STG,GBP
+ACC-02,accounts,currency,A001120,STG,GBP
+ACC-02,accounts,currency,A001390,Euro,EUR
+ACC-02,accounts,currency,A001541,STG,GBP
+ACC-02,accounts,currency,A001726,STG,GBP
+ACC-02,accounts,currency,A001750,STG,GBP
+ACC-02,accounts,currency,A001760,Euro,EUR
+ACC-02,accounts,currency,A001763,Euro,EUR
+ACC-02,accounts,currency,A001779,Euro,EUR
+ACC-02,accounts,currency,A001903,Euro,EUR
+ACC-02,accounts,currency,A001946,STG,GBP
+ACC-02,accounts,currency,A002006,STG,GBP
+ACC-02,accounts,currency,A002014,Euro,EUR
+ACC-02,accounts,currency,A002134,Euro,EUR
+ACC-02,accounts,currency,A002165,STG,GBP
+ACC-02,accounts,currency,A002464,Euro,EUR
+ACC-02,accounts,currency,A002548,Euro,EUR
+ACC-02,accounts,currency,A002633,STG,GBP
+ACC-02,accounts,currency,A002814,Euro,EUR
+ACC-02,accounts,currency,A002902,Euro,EUR
+ACC-02,accounts,currency,A002964,STG,GBP
+ACC-02,accounts,currency,A003066,Euro,EUR
+ACC-02,accounts,currency,A003325,US$,USD
+ACC-02,accounts,currency,A003624,STG,GBP
+ACC-02,accounts,currency,A003702,STG,GBP
+ACC-02,accounts,currency,A003865,Euro,EUR
+ACC-02,accounts,currency,A004019,Euro,EUR
+ACC-02,accounts,currency,A004143,STG,GBP
+ACC-02,accounts,currency,A004174,Euro,EUR
+ACC-02,accounts,currency,A004206,Euro,EUR
+ACC-02,accounts,currency,A004238,Euro,EUR
+ACC-02,accounts,currency,A004284,STG,GBP
+ACC-02,accounts,currency,A004447,STG,GBP
+ACC-02,accounts,currency,A004572,US$,USD
+ACC-02,accounts,currency,A004662,Euro,EUR
+ACC-02,accounts,currency,A004756,Euro,EUR
+ACC-02,accounts,currency,A004782,Euro,EUR
+ACC-02,accounts,currency,A004959,Euro,EUR
+ACC-02,accounts,currency,A004976,US$,USD
+ACC-02,accounts,currency,A005300,Euro,EUR
+ACC-02,accounts,currency,A005488,Euro,EUR
+ACC-02,accounts,currency,A005584,Euro,EUR
+ACC-02,accounts,currency,A005697,Euro,EUR
+ACC-02,accounts,currency,A005802,US$,USD
+ACC-02,accounts,currency,A005812,STG,GBP
+ACC-02,accounts,currency,A005964,STG,GBP
+ACC-02,accounts,currency,A006065,STG,GBP
+ACC-02,accounts,currency,A006451,Euro,EUR
+ACC-02,accounts,currency,A006468,Euro,EUR
+ACC-02,accounts,currency,A006772,Euro,EUR
+ACC-02,accounts,currency,A006791,Euro,EUR
+ACC-02,accounts,currency,A006842,STG,GBP
+ACC-02,accounts,currency,A006894,Euro,EUR
+ACC-02,accounts,currency,A006956,Euro,EUR
+ACC-02,accounts,currency,A007047,STG,GBP
+ACC-02,accounts,currency,A007052,Euro,EUR
+ACC-02,accounts,currency,A007696,STG,GBP
+ACC-02,accounts,currency,A008170,Euro,EUR
+ACC-02,accounts,currency,A008315,Euro,EUR
+ACC-02,accounts,currency,A008345,Euro,EUR
+ACC-02,accounts,currency,A008800,Euro,EUR
+ACC-02,accounts,currency,A008955,STG,GBP
+ACC-02,accounts,currency,A008995,Euro,EUR
+ACC-02,accounts,currency,A009088,Euro,EUR
+ACC-02,accounts,currency,A009128,STG,GBP
+ACC-02,accounts,currency,A009201,Euro,EUR
+ACC-02,accounts,currency,A009240,Euro,EUR
+ACC-02,accounts,currency,A009323,STG,GBP
+ACC-02,accounts,currency,A009342,US$,USD
+ACC-02,accounts,currency,A009473,STG,GBP
+ACC-02,accounts,currency,A009530,STG,GBP
+ACC-02,accounts,currency,A009703,STG,GBP
+ACC-02,accounts,currency,A009762,STG,GBP
+ACC-02,accounts,currency,A009785,Euro,EUR
+ACC-02,accounts,currency,A009887,US$,USD
+ACC-02,accounts,currency,A009889,Euro,EUR
+ACC-02,accounts,currency,A009941,STG,GBP
+ACC-02,accounts,currency,A010031,Euro,EUR
+ACC-02,accounts,currency,A010242,Euro,EUR
+ACC-02,accounts,currency,A010276,Euro,EUR
+ACC-02,accounts,currency,A010380,STG,GBP
+ACC-02,accounts,currency,A010397,STG,GBP
+ACC-02,accounts,currency,A010591,STG,GBP
+ACC-02,accounts,currency,A010649,Euro,EUR
+ACC-02,accounts,currency,A010658,STG,GBP
+ACC-02,accounts,currency,A010682,US$,USD
+ACC-02,accounts,currency,A010895,US$,USD
+LOA-02,loans,interest_rate,L00048,0.0249,2.49
+LOA-02,loans,interest_rate,L00097,0.0477,4.77
+LOA-02,loans,interest_rate,L00109,0.1008,10.08
+LOA-02,loans,interest_rate,L00201,0.0735,7.35
+LOA-02,loans,interest_rate,L00239,0.0923,9.23
+LOA-02,loans,interest_rate,L00243,0.0853,8.53
+LOA-02,loans,interest_rate,L00319,0.0873,8.73
+LOA-02,loans,interest_rate,L00470,0.0671,6.71
+LOA-02,loans,interest_rate,L00558,0.0408,4.08
+LOA-02,loans,interest_rate,L00596,0.0728,7.28
+LOA-02,loans,interest_rate,L00636,0.0805,8.05
+LOA-02,loans,interest_rate,L00685,0.0647,6.47
+LOA-02,loans,interest_rate,L00701,0.1196,11.96
+LOA-02,loans,interest_rate,L00716,0.0537,5.37
+LOA-02,loans,interest_rate,L00792,0.0688,6.88
+LOA-02,loans,interest_rate,L00800,0.1034,10.34
+LOA-02,loans,interest_rate,L00829,0.0661,6.61
+LOA-02,loans,interest_rate,L00854,0.0642,6.42
+LOA-02,loans,interest_rate,L00917,0.0536,5.36
+LOA-02,loans,interest_rate,L00923,0.0906,9.06
+LOA-02,loans,interest_rate,L01004,0.0744,7.44
+LOA-02,loans,interest_rate,L01075,0.0575,5.75
+LOA-02,loans,interest_rate,L01083,0.0223,2.23
+LOA-02,loans,interest_rate,L01093,0.0769,7.69
+LOA-02,loans,interest_rate,L01145,0.079,7.9
+LOA-02,loans,interest_rate,L01173,0.0636,6.36
+LOA-02,loans,interest_rate,L01194,0.0561,5.61
+LOA-02,loans,interest_rate,L01255,0.0672,6.72
+LOA-02,loans,interest_rate,L01346,0.0786,7.86
+LOA-02,loans,interest_rate,L01352,0.1075,10.75
+LOA-02,loans,interest_rate,L01385,0.0959,9.59
+LOA-02,loans,interest_rate,L01514,0.0577,5.77
+LOA-02,loans,interest_rate,L01573,0.0707,7.07
+LOA-02,loans,interest_rate,L01601,0.0961,9.61
+LOA-02,loans,interest_rate,L01703,0.0715,7.15
+LOA-02,loans,interest_rate,L01704,0.0821,8.21
+LOA-02,loans,interest_rate,L01855,0.0876,8.76
+LOA-02,loans,interest_rate,L01940,0.0703,7.03
+LOA-02,loans,interest_rate,L01990,0.0977,9.77
+LOA-02,loans,interest_rate,L02007,0.061,6.1
+LOA-02,loans,interest_rate,L02029,0.0735,7.35
+LOA-02,loans,interest_rate,L02031,0.0625,6.25
+LOA-02,loans,interest_rate,L02042,0.0638,6.38
+LOA-02,loans,interest_rate,L02044,0.0677,6.77
+LOA-02,loans,interest_rate,L02077,0.0792,7.92
+LOA-02,loans,interest_rate,L02081,0.119,11.9
+LOA-02,loans,interest_rate,L02126,0.0801,8.01
+LOA-02,loans,interest_rate,L02174,0.1123,11.23
+LOA-02,loans,interest_rate,L02186,0.1029,10.29
+LOA-02,loans,interest_rate,L02195,0.0472,4.72
+LOA-02,loans,interest_rate,L02224,0.0277,2.77
+LOA-02,loans,interest_rate,L02230,0.0821,8.21
+LOA-02,loans,interest_rate,L02249,0.0511,5.11
+LOA-02,loans,interest_rate,L02261,0.0886,8.86
+LOA-02,loans,interest_rate,L02283,0.0971,9.71
+LOA-02,loans,interest_rate,L02389,0.0793,7.93
+LOA-02,loans,interest_rate,L02402,0.1116,11.16
+LOA-02,loans,interest_rate,L02490,0.0669,6.69
+LOA-02,loans,interest_rate,L02497,0.0964,9.64
+LOA-04,loans,outstanding,L00060,2670.0,0.0
+LOA-04,loans,outstanding,L00066,2970.0,0.0
+LOA-04,loans,outstanding,L00116,2640.0,0.0
+LOA-04,loans,outstanding,L00352,3030.0,0.0
+LOA-04,loans,outstanding,L00501,1890.0,0.0
+LOA-04,loans,outstanding,L00557,8520.0,0.0
+LOA-04,loans,outstanding,L01277,5820.0,0.0
+LOA-04,loans,outstanding,L01417,4170.0,0.0
+LOA-04,loans,outstanding,L01980,3690.0,0.0
+LOA-04,loans,outstanding,L02001,4260.0,0.0
+LOA-04,loans,outstanding,L02020,4530.0,0.0
+LOA-04,loans,outstanding,L02188,1650.0,0.0
+LOA-04,loans,outstanding,L02368,4890.0,0.0
+LOA-04,loans,outstanding,L02377,11040.0,0.0
+TXN-03,transactions,amount,T0000046,15382.0,153.82
+TXN-02,transactions,amount,T0000105,-148.56,148.56
+TXN-02,transactions,amount,T0000927,-50.14,50.14
+TXN-02,transactions,amount,T0001657,-31.63,31.63
+TXN-03,transactions,amount,T0002113,107396.0,1073.96
+TXN-02,transactions,amount,T0002142,-272.73,272.73
+TXN-02,transactions,amount,T0002255,-42.14,42.14
+TXN-02,transactions,amount,T0002702,-34.86,34.86
+TXN-03,transactions,amount,T0002978,103783.0,1037.83
+TXN-03,transactions,amount,T0003329,2705.0,27.05
+TXN-02,transactions,amount,T0003679,-1089.03,1089.03
+TXN-02,transactions,amount,T0003969,-21.62,21.62
+TXN-03,transactions,amount,T0004201,4347.0,43.47
+TXN-03,transactions,amount,T0004662,5033.0,50.33
+TXN-02,transactions,amount,T0005282,-54.3,54.3
+TXN-02,transactions,amount,T0005479,-13.91,13.91
+TXN-02,transactions,amount,T0005597,-14.17,14.17
+TXN-02,transactions,amount,T0005898,-13.01,13.01
+TXN-03,transactions,amount,T0006135,4674.0,46.74
+TXN-03,transactions,amount,T0006148,123827.0,1238.27
+TXN-02,transactions,amount,T0006165,-14.85,14.85
+TXN-02,transactions,amount,T0006386,-100.88,100.88
+TXN-02,transactions,amount,T0007670,-620.46,620.46
+TXN-02,transactions,amount,T0007921,-224.34,224.34
+TXN-03,transactions,amount,T0008428,177937.0,1779.37
+TXN-02,transactions,amount,T0008579,-50.42,50.42
+TXN-03,transactions,amount,T0008601,8183.0,81.83
+TXN-02,transactions,amount,T0008602,-462.5,462.5
+TXN-03,transactions,amount,T0009023,2038.0,20.38
+TXN-03,transactions,amount,T0009161,7647.0,76.47
+TXN-02,transactions,amount,T0009206,-24.65,24.65
+TXN-02,transactions,amount,T0009468,-6.43,6.43
+TXN-02,transactions,amount,T0009665,-26.4,26.4
+TXN-02,transactions,amount,T0010040,-11.27,11.27
+TXN-03,transactions,amount,T0010110,51319.00000000001,513.19
+TXN-03,transactions,amount,T0010144,31588.0,315.88
+TXN-02,transactions,amount,T0010679,-31.69,31.69
+TXN-02,transactions,amount,T0011223,-23.34,23.34
+TXN-03,transactions,amount,T0011564,5246.0,52.46
+TXN-02,transactions,amount,T0012079,-48.3,48.3
+TXN-02,transactions,amount,T0012180,-171.6,171.6
+TXN-02,transactions,amount,T0012238,-50.37,50.37
+TXN-02,transactions,amount,T0012274,-36.57,36.57
+TXN-02,transactions,amount,T0012739,-2724.73,2724.73
+TXN-03,transactions,amount,T0013598,45742.0,457.42
+TXN-02,transactions,amount,T0014002,-20.8,20.8
+TXN-03,transactions,amount,T0014017,21618.0,216.18
+TXN-03,transactions,amount,T0014030,4825.0,48.25
+TXN-02,transactions,amount,T0014371,-741.05,741.05
+TXN-02,transactions,amount,T0015161,-112.26,112.26
+TXN-02,transactions,amount,T0015430,-25.62,25.62
+TXN-02,transactions,amount,T0016224,-65.44,65.44
+TXN-02,transactions,amount,T0016404,-2779.58,2779.58
+TXN-02,transactions,amount,T0016414,-36.99,36.99
+TXN-02,transactions,amount,T0016430,-93.4,93.4
+TXN-03,transactions,amount,T0016612,13944.0,139.44
+TXN-03,transactions,amount,T0016753,4081.0,40.81
+TXN-02,transactions,amount,T0016812,-25.72,25.72
+TXN-02,transactions,amount,T0016965,-211.88,211.88
+TXN-02,transactions,amount,T0017022,-148.21,148.21
+TXN-02,transactions,amount,T0017064,-160.38,160.38
+TXN-02,transactions,amount,T0017686,-57.35,57.35
+TXN-02,transactions,amount,T0017789,-32.97,32.97
+TXN-02,transactions,amount,T0017843,-90.47,90.47
+TXN-02,transactions,amount,T0018337,-521.23,521.23
+TXN-02,transactions,amount,T0018645,-605.99,605.99
+TXN-03,transactions,amount,T0018892,30336.0,303.36
+TXN-02,transactions,amount,T0019762,-83.0,83.0
+TXN-02,transactions,amount,T0019771,-23.65,23.65
+TXN-02,transactions,amount,T0019815,-38.57,38.57
+TXN-02,transactions,amount,T0020082,-1559.91,1559.91
+TXN-03,transactions,amount,T0020446,4307.0,43.07
+TXN-03,transactions,amount,T0020566,4875.0,48.75
+TXN-02,transactions,amount,T0021023,-48.13,48.13
+TXN-02,transactions,amount,T0022968,-18.16,18.16
+TXN-03,transactions,amount,T0023261,2614.0,26.14
+TXN-02,transactions,amount,T0023414,-33.56,33.56
+TXN-03,transactions,amount,T0023453,8492.0,84.92
+TXN-03,transactions,amount,T0023708,13457.0,134.57
+TXN-02,transactions,amount,T0023759,-199.0,199.0
+TXN-02,transactions,amount,T0023900,-203.81,203.81
+TXN-03,transactions,amount,T0023901,16813.0,168.13
+TXN-03,transactions,amount,T0024301,5276.0,52.76
+TXN-02,transactions,amount,T0024709,-10.31,10.31
+TXN-03,transactions,amount,T0024890,23179.0,231.79
+TXN-03,transactions,amount,T0025446,5053.0,50.53
+TXN-03,transactions,amount,T0025952,261109.0,2611.09
+TXN-03,transactions,amount,T0026260,56011.0,560.11
+TXN-02,transactions,amount,T0026436,-1330.1,1330.1
+TXN-02,transactions,amount,T0026501,-26.73,26.73
+TXN-02,transactions,amount,T0027103,-28.32,28.32
+TXN-02,transactions,amount,T0027246,-52.17,52.17
+TXN-02,transactions,amount,T0027251,-3802.39,3802.39
+TXN-02,transactions,amount,T0027369,-264.39,264.39
+TXN-02,transactions,amount,T0027661,-9.17,9.17
+TXN-02,transactions,amount,T0027669,-120.56,120.56
+TXN-03,transactions,amount,T0028867,5559.0,55.59
+TXN-03,transactions,amount,T0029138,8091.0,80.91
+TXN-03,transactions,amount,T0029903,5157.0,51.57
+TXN-03,transactions,amount,T0029977,7643.000000000001,76.43
+TXN-03,transactions,amount,T0030095,44570.0,445.7
+TXN-02,transactions,amount,T0031031,-28.9,28.9
+TXN-02,transactions,amount,T0031063,-20.52,20.52
+TXN-03,transactions,amount,T0031103,17490.0,174.9
+TXN-02,transactions,amount,T0031864,-33.27,33.27
+TXN-02,transactions,amount,T0031931,-841.82,841.82
+TXN-02,transactions,amount,T0032321,-15.09,15.09
+TXN-02,transactions,amount,T0032372,-431.43,431.43
+TXN-03,transactions,amount,T0032536,15169.999999999998,151.7
+TXN-03,transactions,amount,T0032699,95179.0,951.79
+TXN-03,transactions,amount,T0032874,11063.0,110.63
+TXN-03,transactions,amount,T0033339,2434.0,24.34
+TXN-02,transactions,amount,T0033684,-14.43,14.43
+TXN-03,transactions,amount,T0033821,3636.0,36.36
+TXN-03,transactions,amount,T0034270,2710.0,27.1
+TXN-03,transactions,amount,T0034298,2611.0,26.11
+TXN-02,transactions,amount,T0034939,-9.65,9.65
+TXN-02,transactions,amount,T0035060,-134.04,134.04
+TXN-02,transactions,amount,T0035067,-804.96,804.96
+TXN-03,transactions,amount,T0035138,7195.0,71.95
+TXN-02,transactions,amount,T0035664,-441.8,441.8
+TXN-02,transactions,amount,T0036240,-102.66,102.66
+TXN-03,transactions,amount,T0036507,33655.0,336.55
+TXN-02,transactions,amount,T0036594,-35.74,35.74
+TXN-02,transactions,amount,T0036596,-27.49,27.49
+TXN-02,transactions,amount,T0036608,-19.4,19.4
+TXN-02,transactions,amount,T0036714,-153.06,153.06
+TXN-03,transactions,amount,T0036787,1947.0,19.47
+TXN-03,transactions,amount,T0036846,2504.0,25.04
+TXN-02,transactions,amount,T0037216,-65.89,65.89
+TXN-02,transactions,amount,T0037397,-27.31,27.31
+TXN-03,transactions,amount,T0038066,4036.0,40.36
+TXN-03,transactions,amount,T0038251,3696.0,36.96
+TXN-02,transactions,amount,T0038355,-609.95,609.95
+TXN-03,transactions,amount,T0038614,227792.0,2277.92
+TXN-02,transactions,amount,T0038657,-220.13,220.13
+TXN-03,transactions,amount,T0038736,9622.0,96.22
+TXN-03,transactions,amount,T0038773,2440.0,24.4
+TXN-02,transactions,amount,T0039164,-81.95,81.95
+TXN-03,transactions,amount,T0039534,2841.0,28.41
+TXN-03,transactions,amount,T0039822,3853.0,38.53
+TXN-02,transactions,amount,T0040066,-57.95,57.95
+TXN-02,transactions,amount,T0040136,-63.97,63.97
+TXN-02,transactions,amount,T0040280,-2016.51,2016.51
+TXN-02,transactions,amount,T0041090,-47.61,47.61
+TXN-03,transactions,amount,T0041105,239412.0,2394.12
+TXN-03,transactions,amount,T0041262,92255.0,922.55
+TXN-02,transactions,amount,T0041329,-89.33,89.33
+TXN-02,transactions,amount,T0041868,-1394.4,1394.4
+TXN-02,transactions,amount,T0041968,-295.11,295.11
+TXN-02,transactions,amount,T0042711,-1019.93,1019.93
+TXN-02,transactions,amount,T0042951,-1071.82,1071.82
+TXN-02,transactions,amount,T0043543,-17.3,17.3
+TXN-03,transactions,amount,T0043569,3367.0,33.67
+TXN-03,transactions,amount,T0043585,3146.0,31.46
+TXN-02,transactions,amount,T0044000,-51.34,51.34
+TXN-02,transactions,amount,T0044147,-187.25,187.25
+TXN-02,transactions,amount,T0044188,-1386.4,1386.4
+TXN-03,transactions,amount,T0044192,2416.0,24.16
+TXN-02,transactions,amount,T0044301,-64.38,64.38
+TXN-03,transactions,amount,T0044750,53217.99999999999,532.18
+TXN-02,transactions,amount,T0046322,-54.57,54.57
+TXN-03,transactions,amount,T0046756,4358.0,43.58
+TXN-03,transactions,amount,T0046881,24648.0,246.48
+TXN-02,transactions,amount,T0047405,-93.17,93.17
+TXN-03,transactions,amount,T0047591,118853.0,1188.53
+TXN-02,transactions,amount,T0048679,-26.45,26.45
+TXN-03,transactions,amount,T0048738,74813.0,748.13
+TXN-03,transactions,amount,T0049580,12523.0,125.23
+TXN-02,transactions,amount,T0049864,-36.21,36.21
+TXN-02,transactions,amount,T0050462,-259.75,259.75
+TXN-02,transactions,amount,T0050991,-1077.38,1077.38
+TXN-02,transactions,amount,T0051282,-753.79,753.79
+TXN-02,transactions,amount,T0051453,-66.47,66.47
+TXN-03,transactions,amount,T0051618,2787.0,27.87
+TXN-03,transactions,amount,T0052356,33748.0,337.48
+TXN-03,transactions,amount,T0052481,6848.999999999999,68.49
+TXN-03,transactions,amount,T0052986,24351.0,243.51
+TXN-02,transactions,amount,T0053083,-29.81,29.81
+TXN-03,transactions,amount,T0054003,2105.0,21.05
+TXN-02,transactions,amount,T0054308,-29.19,29.19
+TXN-02,transactions,amount,T0054404,-419.94,419.94
+TXN-02,transactions,amount,T0054477,-99.68,99.68
+TXN-02,transactions,amount,T0054786,-1053.74,1053.74
+TXN-02,transactions,amount,T0054939,-120.9,120.9
+TXN-02,transactions,amount,T0054981,-23.76,23.76
+TXN-02,transactions,amount,T0055046,-10.11,10.11
+TXN-02,transactions,amount,T0055183,-28.69,28.69
+TXN-03,transactions,amount,T0055916,1584.0,15.84
+TXN-03,transactions,amount,T0056040,33401.0,334.01
+TXN-02,transactions,amount,T0056652,-539.72,539.72
+TXN-02,transactions,amount,T0057659,-840.32,840.32
+TXN-02,transactions,amount,T0057778,-780.61,780.61
+TXN-03,transactions,amount,T0058249,9350.0,93.5
+TXN-03,transactions,amount,T0058426,16450.0,164.5
+TXN-02,transactions,amount,T0058870,-9.93,9.93
+TXN-02,transactions,amount,T0059162,-21.41,21.41
+TXN-03,transactions,amount,T0059423,37395.0,373.95
