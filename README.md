@@ -21,7 +21,7 @@ A fictional digital bank does not trust its own reports. This project finds out 
 
 ![Root causes](output/root_causes.png)
 
-**Dashboard:** download [`output/dashboard.html`](output/dashboard.html) and open it in a browser. It includes every rule and a searchable data catalog.
+**Dashboard:** [open the live dashboard](https://siddhipatel000.github.io/bank-data-governance/output/dashboard.html), or download [`output/dashboard.html`](output/dashboard.html) and open it in a browser. It includes every rule and a searchable data catalog.
 
 ## How it works
 
